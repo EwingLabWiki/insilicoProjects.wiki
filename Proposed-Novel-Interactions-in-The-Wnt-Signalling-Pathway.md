@@ -1,4 +1,4 @@
-### Proposed Novel Interactions in The Wnt Signalling Pathway
+### Abstract
 This study aims to identify new interactants within the Wnt signalling 
 pathway with the aim of achieving a better characterisation of regulators 
 and/or activators of the pathway. Wnt signalling has been demonstrated to 
