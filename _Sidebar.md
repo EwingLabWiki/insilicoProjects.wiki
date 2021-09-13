@@ -1,6 +1,7 @@
- - Overview
+ - OVERVIEW
     - [Overview](Home)
     - [Useful links](Bioinformatics-Tools-and-Links)
+ - PREVIOUS PROJECTS
  - Curation and Text Mining
     - [Wnt network](The-Wnt-Signalling-Network.-A-Curation-project-of-the-wider-protein-interaction-network-of-Wnt-signalling)
     - [Wnt network](A-Project-To-Elucidate-The-Biochemical--Regulation-and-Possible-Modulators-Of-The--Wnt-Pathway-Through-The-Curation-Of--Scientific-Literature.)
