@@ -13,3 +13,4 @@ databases, to desktop network mapping software, and how they can be used in comb
 to create useful resources like protein network maps.
 
 ![](https://github.com/EwingLabWiki/insilicoProjects/blob/main/Heffler-1.png)
+![](https://github.com/EwingLabWiki/insilicoProjects/blob/main/Heffler-2.png)
