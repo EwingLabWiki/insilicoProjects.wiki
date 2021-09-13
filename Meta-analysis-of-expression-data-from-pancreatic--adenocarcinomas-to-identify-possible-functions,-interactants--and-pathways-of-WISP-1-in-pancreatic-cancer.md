@@ -1,4 +1,4 @@
-## Meta-analysis of expression data from pancreatic adenocarcinomas to identify possible functions, interactants and pathways of WISP-1 in pancreatic cancer
+## Abstract
 
 Pancreatic cancer has a five-year survival rate of between 5 to 10%7
 . As increased 
