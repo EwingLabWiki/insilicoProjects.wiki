@@ -1,5 +1,5 @@
 3rd Year Projects
 # My menu
-* [Home][home]
+* [Home][Home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
