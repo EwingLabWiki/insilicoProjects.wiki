@@ -11,3 +11,5 @@ significance were found. The project did however illustrate the power of some of
 available to the bioinformatics researcher, from online search repositories and interaction 
 databases, to desktop network mapping software, and how they can be used in combination 
 to create useful resources like protein network maps.
+
+![](https://github.com/EwingLabWiki/insilicoProjects/blob/main/Heffler-1.png)
