@@ -1,6 +1,6 @@
 ## Meta-analysis of expression data from pancreatic adenocarcinomas to identify possible functions, interactants and pathways of WISP-1 in pancreatic cancer
 
-Aims of the study 
+**Aims of the study **
 This study looks to identify WISP-1’s function in pancreatic cancer and the pathways or 
 interactants which are likely to be important to WISP-1. Insights into the role of WISP-1 in 
 the progression of pancreatic cancer could lead to an area of research for potential 
