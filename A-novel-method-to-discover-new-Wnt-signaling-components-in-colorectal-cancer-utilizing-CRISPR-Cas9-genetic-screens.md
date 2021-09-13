@@ -1,4 +1,4 @@
-### A novel method to discover new Wnt signaling components in colorectal cancer utilizing CRISPR-Cas9 genetic screens
+### Abstract
 
 berrant or hyperactive Wnt signalling is a prominent cause of many types of cancer. However, the complexity and layers of signalling are not fully understood.
 Genome-scale CRISPR-Cas9 fitness screens catalogued by the Broad Institute into
