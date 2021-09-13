@@ -37,13 +37,13 @@
 <li><a href="https://gemma.msl.ubc.ca/" class="TMLlink">Gemma</a> (co-expression analysis to identify genes with similar expression profiles)</li>
 <li><a href="http://www.expression.cs.cmu.edu/" class="TMLlink">ExpressionBlast</a> (search for GEO experiments with similar differentially expressed genes)</li>
 </ul>
-<p class="WYSIWYG_NBNL">&#160;</p>
+
 <h6 class="TML">Protein interaction databases</h6>
 <ul>
 <li><a href="http://thebiogrid.org" target="_top">BioGRID</a> database of physical and genetic interactions</li>
 <li><a href="http://www.ebi.ac.uk/intact/" target="_top">IntAct</a></li>
 </ul>
-<h6 class="TML"><span class="WYSIWYG_PROTECTED">&lt;a&#160;name="Protein_sequence_and_conservation"&gt;</span><span class="WYSIWYG_PROTECTED">&lt;/a&gt;</span> Cancer and other disease associated mutations</h6>
+<h6 Cancer and other disease associated mutations</h6>
 <ul>
 <li><b>Analyze mutation patterns of these genes in diverse cancers and diseases</b></li>
 <li>What diseases are the mutations associated with?</li>
@@ -60,7 +60,7 @@
 </ul>
 <h6 class="TML">Dependency Maps from CRISPr and RNAi screens</h6>
 <ul>
-<li><span class="WYSIWYG_LINK">https://www.depmap.org</span></li>
+<li><a href="http://www.depmap.org/" class="TMLlink">Cancer Dependency Map Project</a></li>
 </ul>
 <h6>The Cancer Genome Atlas (TCGA) Project</h6>
 <ul>
