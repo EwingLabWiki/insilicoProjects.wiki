@@ -19,9 +19,3 @@
  - Meta-Analyses and Omics
     - [Meta-analysis/Gene-expression](ENRICHED-PATHWAYS-ASSOCIATED-WITH-OBESITY)
     - [Meta-analysis/Gene-expression](Using-protein-networks-to-investigate-hyperresponsive-pathways-and-their-underlying--mechanisms-across-large-scale-gene-expression-data)
-
-
-
-
-- Third item
-    - Indented item
