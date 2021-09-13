@@ -1,11 +1,12 @@
  - Overview
     - [Overview](Home)
- - [Overview/Useful links](Bioinformatics-Tools-and-Links)
- - [Curation/Wnt network](The-Wnt-Signalling-Network.-A-Curation-project-of-the-wider-protein-interaction-network-of-Wnt-signalling)
- - [Curation/Wnt network](A-Project-To-Elucidate-The-Biochemical--Regulation-and-Possible-Modulators-Of-The--Wnt-Pathway-Through-The-Curation-Of--Scientific-Literature.)
- - [Curation/Wnt network](Proposed-Novel-Interactions-in-The-Wnt-Signalling-Pathway)
- - [Curation/USP7 interactome](Curation-of-USP7-interactions-and-their-role-in-cancer)
- - [Curation/Machine Learning/Wnt network](Reconstruction-and-Visualisation-of-the-Wnt-Signalling-Network-by-Text-Mining-of-Scientific-Literature)
+    - [Useful links](Bioinformatics-Tools-and-Links)
+ - Curation and Text Mining
+    - [Wnt network](The-Wnt-Signalling-Network.-A-Curation-project-of-the-wider-protein-interaction-network-of-Wnt-signalling)
+    - [Wnt network](A-Project-To-Elucidate-The-Biochemical--Regulation-and-Possible-Modulators-Of-The--Wnt-Pathway-Through-The-Curation-Of--Scientific-Literature.)
+    - [Wnt network](Proposed-Novel-Interactions-in-The-Wnt-Signalling-Pathway)
+    - [USP7 interactome](Curation-of-USP7-interactions-and-their-role-in-cancer)
+    - [Machine Learning/Wnt network](Reconstruction-and-Visualisation-of-the-Wnt-Signalling-Network-by-Text-Mining-of-Scientific-Literature)
  - [Omics Analysis/colorectal](A-novel-method-to-discover-new-Wnt-signaling-components-in-colorectal-cancer-utilizing-CRISPR-Cas9-genetic-screens)
  - [Omics Analysis/colorectal](Do-Dickkopf-and-Axin-show-similar-patterns-of-gene-expression-across-various-cancers)
  - [Omics Analysis/USP7](Functional-Proteogenomic-Analysis--of-USP7-in-Colorectal--Cancer)
