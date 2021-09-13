@@ -1,13 +1,16 @@
 
 <h3>What do we study?</h3>
 <p>Our laboratory studies protein-protein interactions and the networks that these interactions function within. Protein-protein interactions are often altered in disease through mutation, disrupting the underlying networks. Our interest is to understand how mutations in cancer disrupt protein interaction networks. We study the networks of interacting proteins that carry out fundamental cellular processes such as signal transduction. We are interested in 'mapping' these interactions in cancer cells, to understand how cancer subverts normal cellular functions. A particular interest is the Wnt signaling pathway, an important signal transduction pathway during animal development and in cancer.</p>
+
 <h3>Omics Approaches</h3>
 <p>We use large-scale proteomics and transcriptomics techniques to identify and quantify thousands of proteins or RNAs once, so that we gain a comprehensive view of how gene and protein expression is regulated. Affinity-purification mass-spectrometry (AP-MS) is a key technique that allows us to identify the interacting partners of a protein of interest. This technique first isolates a target protein using an antibody and then uses mass-spectrometry to identify the proteins that are associated with the target protein. By studying these interacting partners, we can gain insight into what the function of the protein is. By studying the interacting partners of a mutant protein we can understand what happens in the cell when proteins are mutated. We use these techniques in cancer cells to understand which mutations drive cancer.</p>
+
 <h3>Computational / Bioinformatics Approaches</h3>
 <p>Computational (bioinformatics) techniques are an essential tool when dealing with the large-scale data tha result from omics experiments. Programming languages such as Python, Perl and R are powerful tools that can be used to process, analyze, integrate and visualize molecular data. We are also interested in applying techniques of Big Data analysis in molecular biology. This <a href="https://www.youtube.com/watch?v=4_0l2DJslw8">video was made by undergraduate students</a> working with us.</p>
-<p>&nbsp;</p>
+
 <h3>What will I gain from working in this lab?</h3>
 <p>You will gain experience in cutting-edge research as well as becoming familiar with molecular biological, proteomic and computational approaches.</p>
+
 <h3>Further reading&nbsp;</h3>
 <p>Reading lists for our laboratory are <a href="http://www.zotero.org/groups/ewinglab/items/collectionKey/8IUNBUME">here</a></p>
 <p>See papers and reviews in:</p>
@@ -17,4 +20,3 @@
 	<li><a href="https://www.zotero.org/groups/ewinglab/items/collectionKey/NIZBWFI6">Mass-spectrometry proteomics</a></li>
 	<li><a href="https://www.zotero.org/groups/ewinglab/items/collectionKey/2FV35TMN">Bioinformatic tools and tutorials</a></li>
 </ul>
-
