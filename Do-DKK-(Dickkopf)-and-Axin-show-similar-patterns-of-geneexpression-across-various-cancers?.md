@@ -14,3 +14,9 @@ comparing across the cancer cohorts, but most drastically in DKK3 in acute myelo
 TCGA methylation data, it was found that the 1st exon is highly methylated and weakly anticorrelates with the low level of DKK3 expression. Furthermore, as DKK3 was found in 
 literature to have a significant role in the differentiation of monocytes into dendritic cells, it’s
 under-expression could suggest a possible therapeutic target for acute myeloid leukaemia. 
+
+![](https://github.com/EwingLabWiki/insilicoProjects/blob/main/Waugh-1.png)
+
+![](https://github.com/EwingLabWiki/insilicoProjects/blob/main/Waugh-2.png)
+
+![](https://github.com/EwingLabWiki/insilicoProjects/blob/main/Waugh-3.png)
