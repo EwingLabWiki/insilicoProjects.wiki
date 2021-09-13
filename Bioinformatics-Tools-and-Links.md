@@ -67,7 +67,7 @@
 <li>TCGA is the most comprehensive attempt to understand different cancers using genomics techniques</li>
 <li><a href="http://cancergenome.nih.gov/" target="_top">http://cancergenome.nih.gov/</a></li>
 </ul>
-<h6 class="TML"><span class="WYSIWYG_PROTECTED">&lt;a&#160;name="Other_sources_of_information"&gt;</span><span class="WYSIWYG_PROTECTED">&lt;/a&gt;</span> Other sources of information</h6>
+<h6>Other sources of information</h6>
 <ul>
 <li><a href="http://geneontology.org/" target="_top">Gene Ontology</a></li>
 <li><a href="http://genecards.org/" target="_top">GeneCards</a></li>
