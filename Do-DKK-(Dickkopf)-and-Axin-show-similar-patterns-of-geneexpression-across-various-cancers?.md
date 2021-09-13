@@ -1,4 +1,4 @@
-### Do DKK (Dickkopf) and Axin show similar patterns of geneexpression across various cancers?
+### Abstract
 The canonical Wnt signalling pathway, also known as the Wnt/β-catenin signalling pathway 
 can function in the instigation of cell proliferation and differentiation, within tissues 
 throughout the body. However, due to this role, canonical Wnt signalling must be tightly 
