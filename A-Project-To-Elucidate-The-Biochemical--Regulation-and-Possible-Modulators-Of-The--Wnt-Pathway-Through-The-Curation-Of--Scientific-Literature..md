@@ -1,4 +1,4 @@
-### A Project To Elucidate The Biochemical  Regulation and Possible Modulators Of The  Wnt Pathway Through The Curation Of  Scientific Literature. 
+### Abstract 
 The purpose of the project was to assess the possibility of discovering new modulators or 
 regulators of the Wnt Cell Signalling Pathway through the curation of scientific literature 
 and the building of a workflow suitable to deal with the reviewed data. The Wnt (Wingless 
