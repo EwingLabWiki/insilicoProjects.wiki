@@ -1,4 +1,4 @@
-### Functional Proteogenomic Analysis  of USP7 (HAUSP) in Colorectal  Cancer
+### Abstract
 Ubiquitin Specific protease 7 (USP7 or HAUSP) is a deubiquitinating enzyme (DUB) that 
 stabilises target proteins from being degraded by the proteasome. It has a central role in the 
 regulation of several key cancer drivers such as p53-MDM2, PTEN, β-catenin, FOXO4 and 
