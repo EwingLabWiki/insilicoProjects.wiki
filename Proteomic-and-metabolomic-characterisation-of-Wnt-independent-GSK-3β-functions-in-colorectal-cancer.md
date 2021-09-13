@@ -1,6 +1,4 @@
-### Proteomic and metabolomic characterisation of
-Wnt-independent GSK-3β functions in colorectal
-cancer
+### Proteomic and metabolomic characterisation of Wnt-independent GSK-3β functions in colorectal cancer
 Colorectal cancer is a major cause of cancer deaths worldwide in both men and women,
 accounting for 9.2% of mortality from cancer. The cancer exhibits altered signalling,
 especially in the Wnt signalling pathway, as well as altered metabolism of lipids, glucose
