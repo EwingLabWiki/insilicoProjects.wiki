@@ -62,7 +62,7 @@
 <ul>
 <li><span class="WYSIWYG_LINK">https://www.depmap.org</span></li>
 </ul>
-<h6 class="TML"><span class="WYSIWYG_PROTECTED">&lt;a&#160;name="The_Cancer_Genome_Atlas_40TCGA_41_Project"&gt;</span><span class="WYSIWYG_PROTECTED">&lt;/a&gt;</span> The Cancer Genome Atlas (TCGA) Project</h6>
+<h6>The Cancer Genome Atlas (TCGA) Project</h6>
 <ul>
 <li>TCGA is the most comprehensive attempt to understand different cancers using genomics techniques</li>
 <li><a href="http://cancergenome.nih.gov/" target="_top">http://cancergenome.nih.gov/</a></li>
