@@ -8,8 +8,13 @@
 <h3>Computational / Bioinformatics Approaches</h3>
 <p>Computational (bioinformatics) techniques are an essential tool when dealing with the large-scale data tha result from omics experiments. Programming languages such as Python, Perl and R are powerful tools that can be used to process, analyze, integrate and visualize molecular data. We are also interested in applying techniques of Big Data analysis in molecular biology. This <a href="https://www.youtube.com/watch?v=4_0l2DJslw8">video was made by undergraduate students</a> working with us.</p>
 
-<h3>What will I gain from working in this lab?</h3>
-<p>You will gain experience in cutting-edge research as well as becoming familiar with molecular biological, proteomic and computational approaches.</p>
+<h3>What will I gain from working in this group?</h3>
+*     Gain an in-depth understanding of the biology of colorectal cancer and Wnt signaling
+*     How to use large-scale datasets to answer interesting and important biological / biomedical questions
+*     How to visualize and represent complex or large-scale data
+*     How to analyse specific types of biological data (sequence, gene-expression, proteomic) and how to interpret the results
+*     What the limitations of each type of data are (noise, false positives, false negatives)
+*     How to use existing tools and to write scripts in languages such as Perl or R to analyze data 
 
 <h3>Further reading&nbsp;</h3>
 <p>Reading lists for our laboratory are <a href="http://www.zotero.org/groups/ewinglab/items/collectionKey/8IUNBUME">here</a></p>
