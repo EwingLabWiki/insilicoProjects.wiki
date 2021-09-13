@@ -15,9 +15,8 @@ either directly or indirectly with this pathway. This report finds the
 centrosome related proteins encoded by the CDKRAP5 gene and the ATAD5 
 gene to be potential interactants with the Wnt signalling pathway due to 
 their known functions, related proteins and difference in expression 
-between cells in a resting state and cells treated with Wnt protein.
-
-![](https://github.com/EwingLabWiki/insilicoProjects/blob/main/Bryn-1.png)
-Discussed here is also the potential for other proteins encoded by genes 
+between cells in a resting state and cells treated with Wnt protein. Discussed here is also the potential for other proteins encoded by genes 
 with significant difference in expression to be able to interact in some 
 manner with known Wnt signalling components. 
+
+![](https://github.com/EwingLabWiki/insilicoProjects/blob/main/Bryn-1.png)
