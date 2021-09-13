@@ -1,5 +1,3 @@
-Welcome to the insilicoProjects wiki!
-<!--WYSIWYG content - do not remove this comment, and never use this identical text in your topics-->
 <h6 class="TML">Pathway and Process analysis</h6>
 <p class="WYSIWYG_NBNL">Having identified and quantified gene or protein expression across biological samples, what do these results mean in terms of the underlying biology? See refs on zotero <a href="https://www.zotero.org/groups/ewinglab/items/collectionKey/7SC6QS9M" class="TMLlink">here</a></p>
 <p>Questions that we can address include:</p>
@@ -79,4 +77,3 @@ Welcome to the insilicoProjects wiki!
 <ul>
 <li><a href="http://nemates.org/MA/progs/overlap_stats.html" class="TMLlink">Statistical significance of the overlap</a></li>
 </ul>
-<p>-- <a href="Main.RobEwing" data-wikiword="Main.RobEwing">Main.RobEwing</a> - 10 Oct 2014</p>
