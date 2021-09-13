@@ -1,4 +1,4 @@
-### The complex system of interactions between canonical and non-canonical Wnt signalling components in colorectal cancer: a TCGA data-mining approach
+### Abstract
 Wnt signalling is one of the most important signal transduction pathways as it plays major 
 roles during development as well as in adult life. Its main branches are canonical Wnt (which is 
 dependent on β-catenin protein) and non-canonical Wnt (which acts independently of this 
