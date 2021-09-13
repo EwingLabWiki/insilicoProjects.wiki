@@ -25,3 +25,4 @@ ability to activate integrin receptors.
 From the data obtained, it is concluded that WISP-1 may act to modulate biological 
 adhesion and inhibit a key tumour suppressor, leading to the progression of pancreatic 
 cancer.
+![](https://github.com/EwingLabWiki/insilicoProjects/blob/main/Nock-1.png)
