@@ -1,3 +1,7 @@
+
+Whilst we have specific areas of research interest in our group, we encourage new members of the group or those undertaking final year projects to develop their own project ideas. These ideas can then be refined in discussion with other members of the group. There's more on our research interests [here]
+
+
 Explore the papers listed on the overview page, the links and resources [here] and the previous projects listed below.
 
 ### Project and Question types
