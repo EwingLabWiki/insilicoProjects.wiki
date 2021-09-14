@@ -1,20 +1,28 @@
 Whilst we have specific areas of research interest in our group, we encourage new members of the group or those undertaking final year projects to develop their own project ideas. These ideas can then be refined in discussion with other members of the group. There's more on our research interests [here](/EwingLabWiki/insilicoProjects/wiki/Home), where you can also find lists of relevant papers. See also the list of useful tools and resources [here](/EwingLabWiki/insilicoProjects/wiki/Bioinformatics-Tools-and-Links). You will also find links to representative projects (abstracts and a representative figure or two) - see the menu. Have a read though these, our research interests and then condider the points below when you think about specific projects.
 
-### Project and Question types
+# Project and Question types
 The 3rd year and Master's in silico / data projects that students in our group typically undertake are focused on several questions, and may use multiple types of data. Those data are usually from quantitative omics (transcriptomic, proteomic) or other large-scale molecular profiling studies. 
 
-### What type of question do I want to address?
+## What type of question do I want to address?
 
 The types of question we address usually fall in to one of these groups:
 
 * For a given gene/protein of interest, what are the functional interactions of that gene/protein (for example which other protein does our protein of interest interact with). Determining this often allows us to better understand the function of the protein in the context of the network of interactions that it undergoes. For example we may be able to determine that a protein of interest interacts with another protein that has a known function in a signaling pathway, thus potentially linking our protein of interest to that signaling pathway. Examples of this type of project are 
 [here](/EwingLabWiki/insilicoProjects/wiki/Proposed-Novel-Interactions-in-The-Wnt-Signalling-Pathway), [here](https://github.com/EwingLabWiki/insilicoProjects/wiki/Curation-of-USP7-interactions-and-their-role-in-cancer) and [here](/EwingLabWiki/insilicoProjects/wiki/Proteomic-and-metabolomic-characterisation-of-Wnt-independent-GSK3B-functions-in-colorectal-cancer).
 
-* For a disease (or biological process) of interest, what pathways and protein networks are associated with that disease? For example, we might ask what sets of genes or proteins are drivers in a specific type of tumor (e.g. colorectal). This type of question would potentially allow us to identify new targets for therapeutics against the specific disease. We might address this question by comparison of 'normal' tissue to disease 'tissue', for example through analysis of transcriptomic or proteomic data. Examples of this type of project are [here](/EwingLabWiki/insilicoProjects/wiki/The-complex-system-of-interactions-between-canonical-and-non-canonical-Wnt-signalling-components-in-colorectal-cancer.-A-TCGA-data-mining-approach)
+* For a disease (or biological process) of interest, what pathways and protein networks are associated with that disease? For example, we might ask what sets of genes or proteins are drivers in a specific type of tumor (e.g. colorectal). This type of question would potentially allow us to identify new targets for therapeutics against the specific disease. We might address this question by comparison of 'normal' tissue to disease 'tissue', for example through analysis of transcriptomic or proteomic data. Examples of this type of project are [here](/EwingLabWiki/insilicoProjects/wiki/The-complex-system-of-interactions-between-canonical-and-non-canonical-Wnt-signalling-components-in-colorectal-cancer.-A-TCGA-data-mining-approach), [here](/EwingLabWiki/insilicoProjects/wiki/A-novel-method-to-discover-new-Wnt-signaling-components-in-colorectal-cancer-utilizing-CRISPR-Cas9-genetic-screens) and [here](EwingLabWiki/insilicoProjects/wiki/ENRICHED-PATHWAYS-ASSOCIATED-WITH-OBESITY).
 
-* We are also interested in 'meta-analysis' of omics (transcriptomics, proteomics) studies. This means that we want to survey multiple such studies with the goal of identifying the commonalities (or differences) between the studies. For example, by comparing several transcriptomic studies of colorectal cancer, we may be able to increase our confidence in a given gene, pathway or network being important in that disease.
+## What methodological approach could I use?
 
-* We are also interested in integration of different types of omics data. For example, if we have a study in which we have both transcriptomic and proteomic profiles from colorectal tumors, can we learn more about the molecular phenotype of those tumors by integrating or comparing these different types of data. This approach is now becoming increasingly common, and a whole interest area has arisen (termed 'multi-omics').
+* We are interested in 'meta-analysis' of omics (transcriptomics, proteomics) studies. This means that we want to survey multiple such studies with the goal of identifying the commonalities (or differences) between the studies. For example, by comparing several transcriptomic studies of colorectal cancer, we may be able to increase our confidence in a given gene, pathway or network being important in that disease. Example project are [here](/EwingLabWiki/insilicoProjects/wiki/Using-protein-networks-to-investigate-hyperresponsive-pathways-and-their-underlying--mechanisms-across-large-scale-gene-expression-data), [here](EwingLabWiki/insilicoProjects/wiki/Meta-analysis-of-expression-data-from-pancreatic--adenocarcinomas-to-identify-possible-functions,-interactants--and-pathways-of-WISP-1-in-pancreatic-cancer).
+
+* We are also interested in integration of different types of omics data. For example, if we have a study in which we have both transcriptomic and proteomic profiles from colorectal tumors, can we learn more about the molecular phenotype of those tumors by integrating or comparing these different types of data. This approach is now becoming increasingly common, and a whole interest area has arisen (termed 'multi-omics'). An example project is here [here](/EwingLabWiki/insilicoProjects/wiki/A-novel-method-to-discover-new-Wnt-signaling-components-in-colorectal-cancer-utilizing-CRISPR-Cas9-genetic-screens).
+
+## What types of data might I use?
+Most of our projects to date have made use of 3 types of data: 
+* Scientific literature (through text mining). See these projects: [1](/EwingLabWiki/insilicoProjects/wiki/The-Wnt-Signalling-Network.-A-Curation-project-of-the-wider-protein-interaction-network-of-Wnt-signalling)
+* Proteomics (see [example project]())
+* Transcriptomics
 
 
 ### What 
