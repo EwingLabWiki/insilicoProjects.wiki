@@ -29,5 +29,5 @@ Most of our projects to date have made use of 3 types of data:
 ## What tools do I want to use and what skills do I want to develop?
 Whilst these are all data-driven projects, consider whether:
 * You want to make use of web-based tools primarily or want to further develop your coding skills (e.g. R, Python, SQL)
-* You want a more 'computational' project, or one that is less so, and might make use of theanalytical skills that you have.
+* You want a more 'computational' project (see [1](/EwingLabWiki/insilicoProjects/wiki/A-novel-method-to-discover-new-Wnt-signaling-components-in-colorectal-cancer-utilizing-CRISPR-Cas9-genetic-screens), [2](/EwingLabWiki/insilicoProjects/wiki/Reconstruction-and-Visualisation-of-the-Wnt-Signalling-Network-by-Text-Mining-of-Scientific-Literature)), or one that is less so (see [1](/EwingLabWiki/insilicoProjects/wiki/Proposed-Novel-Interactions-in-The-Wnt-Signalling-Pathway), [2](/EwingLabWiki/insilicoProjects/wiki/Curation-of-USP7-interactions-and-their-role-in-cancer)), and might make use of the analytical skills that you have.
  
