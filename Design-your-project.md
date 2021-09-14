@@ -31,3 +31,10 @@ Whilst these are all data-driven projects, consider whether:
 * You want to make use of web-based tools primarily or want to further develop your coding skills (e.g. R, Python, SQL)
 * You want a more 'computational' project (see [1](/EwingLabWiki/insilicoProjects/wiki/A-novel-method-to-discover-new-Wnt-signaling-components-in-colorectal-cancer-utilizing-CRISPR-Cas9-genetic-screens), [2](/EwingLabWiki/insilicoProjects/wiki/Reconstruction-and-Visualisation-of-the-Wnt-Signalling-Network-by-Text-Mining-of-Scientific-Literature)), or one that is less so (see [1](/EwingLabWiki/insilicoProjects/wiki/Proposed-Novel-Interactions-in-The-Wnt-Signalling-Pathway), [2](/EwingLabWiki/insilicoProjects/wiki/Curation-of-USP7-interactions-and-their-role-in-cancer)), and might make use of the analytical skills that you have.
  
+## Specific projects for 2021
+Current research in the laboratory, and for which omics datasets have ben generated:
+* USP7 proteomics study (identifying possible substrates of the de-ubiquitinase USP7 in colorectal cancer)
+* Zika infection of brain tumor cells. A multi-omics study to identify the molecular mechanisms by which the Zika virus causes cell death in neural precursor cells and oncolysis of brain tumor cells
+* Integration of SNP data on molecular networks
+* Mining the Cancer Cell Dependency Map
+ 
