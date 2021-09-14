@@ -20,9 +20,10 @@ The types of question we address usually fall in to one of these groups:
 
 ## What types of data might I use?
 Most of our projects to date have made use of 3 types of data: 
-* Scientific literature (through text mining). See these projects: [1](/EwingLabWiki/insilicoProjects/wiki/The-Wnt-Signalling-Network.-A-Curation-project-of-the-wider-protein-interaction-network-of-Wnt-signalling)
-* Proteomics (see [example project]())
-* Transcriptomics
 
+* Scientific literature (through text mining). See these projects: [1](/EwingLabWiki/insilicoProjects/wiki/Reconstruction-and-Visualisation-of-the-Wnt-Signalling-Network-by-Text-Mining-of-Scientific-Literature), [2](/EwingLabWiki/insilicoProjects/wiki/The-Wnt-Signalling-Network.-A-Curation-project-of-the-wider-protein-interaction-network-of-Wnt-signalling), [3](/EwingLabWiki/insilicoProjects/wiki/A-Project-To-Elucidate-The-Biochemical--Regulation-and-Possible-Modulators-Of-The--Wnt-Pathway-Through-The-Curation-Of--Scientific-Literature.)
 
-### What 
+* Proteomics. See these projects: [1](/EwingLabWiki/insilicoProjects/wiki/Proteomic-and-metabolomic-characterisation-of-Wnt-independent-GSK3B-functions-in-colorectal-cancer), [2](/EwingLabWiki/insilicoProjects/wiki/Curation-of-USP7-interactions-and-their-role-in-cancer)
+
+* Transcriptomics. See these projects; [1](https://github.com/EwingLabWiki/insilicoProjects/wiki/The-complex-system-of-interactions-between-canonical-and-non-canonical-Wnt-signalling-components-in-colorectal-cancer.-A-TCGA-data-mining-approach), [2](/EwingLabWiki/insilicoProjects/wiki/The-Pathways-and-Biological-Processes-Interrupted-in-Neural-Progenitor-Cells-by-Zika-Virus-Infection), [3](EwingLabWiki/insilicoProjects/wiki/Investigating-How-Beta-Catenin-is-Regulated-Across-Prostate-Tumour-Samples)
+
