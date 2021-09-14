@@ -1,5 +1,6 @@
  - **OVERVIEW**
     - [Overview](Home)
+    - [Design your project](Design-your-project)
     - [Useful links](Bioinformatics-Tools-and-Links)
 
  - **PREVIOUS PROJECTS**
