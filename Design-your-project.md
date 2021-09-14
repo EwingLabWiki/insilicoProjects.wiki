@@ -1,8 +1,4 @@
-
-Whilst we have specific areas of research interest in our group, we encourage new members of the group or those undertaking final year projects to develop their own project ideas. These ideas can then be refined in discussion with other members of the group. There's more on our research interests [here](/EwingLabwiki/Overview/)
-
-
-Explore the papers listed on the overview page, the links and resources [here] and the previous projects listed below.
+Whilst we have specific areas of research interest in our group, we encourage new members of the group or those undertaking final year projects to develop their own project ideas. These ideas can then be refined in discussion with other members of the group. There's more on our research interests [here](/EwingLabWiki/insilicoProjects/wiki/Home), where you can also find lists of relevant papers. See also the list of useful tools and resources [here](/EwingLabWiki/insilicoProjects/wiki/Bioinformatics-Tools-and-Links). You will also find links to representative projects (abstracts and a representative figure or two) - see the menu. Have a read though these, our research interests and then condider the points below when you think about specific projects.
 
 ### Project and Question types
 The 3rd year and Master's in silico / data projects that students in our group typically undertake are focused on several questions, and may use multiple types of data. Those data are usually from quantitative omics (transcriptomic, proteomic) or other large-scale molecular profiling studies. 
