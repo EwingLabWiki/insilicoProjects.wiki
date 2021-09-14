@@ -1,7 +1,7 @@
 Explore the papers listed on the overview page, the links and resources [here] and the previous projects listed below.
 
 ### Project and Question types
-The 3rd year and Master's in silico / data projects that students in our group typically undertake are focused on several questions, and may use multiple types of data. Those data are usually from transcriptomic, proteomic or other large-scale molecular profiling studies. 
+The 3rd year and Master's in silico / data projects that students in our group typically undertake are focused on several questions, and may use multiple types of data. Those data are usually from quantitative omics (transcriptomic, proteomic) or other large-scale molecular profiling studies. 
 
 ### What type of question do I want to address?
 
@@ -11,7 +11,9 @@ The types of question we address usually fall in to one of these groups:
 
 * For a disease (or biological process) of interest, what pathways and protein networks are associated with that disease? For example, we might ask what sets of genes or proteins are drivers in a specific type of tumor (e.g. colorectal). This type of question would potentially allow us to identify new targets for therapeutics against the specific disease. We might address this question by comparison of 'normal' tissue to disease 'tissue', for example through analysis of transcriptomic or proteomic data.
 
-* Increasingly, we are also interested in 'meta-analysis' of omics (transcriptomics, proteomics) studies. This means that we want to survey multiple such studies with the goal of identifying the commonalities (or differences) between the studies. For example, by comparing several transcriptomic studies of colorectal cancer, we may be able to increase our confidence in a given gene, pathway or network being important in that disease.  
+* We are also interested in 'meta-analysis' of omics (transcriptomics, proteomics) studies. This means that we want to survey multiple such studies with the goal of identifying the commonalities (or differences) between the studies. For example, by comparing several transcriptomic studies of colorectal cancer, we may be able to increase our confidence in a given gene, pathway or network being important in that disease.
+
+* We are also interested in integration of different types of omics data. For example, if we have a study in which we have both transcriptomic and proteomic profiles from colorectal tumors, can we learn more about the molecular phenotype of those tumors by integrating or comparing these different types of data. This approach is now becoming increasingly common, and a whole interest area has arisen (termed 'multi-omics').
 
 
 ### What 
