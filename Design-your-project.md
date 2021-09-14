@@ -26,3 +26,8 @@ Most of our projects to date have made use of 3 types of data:
 * Proteomics. See these projects: [1](/EwingLabWiki/insilicoProjects/wiki/Proteomic-and-metabolomic-characterisation-of-Wnt-independent-GSK3B-functions-in-colorectal-cancer), [2](/EwingLabWiki/insilicoProjects/wiki/Curation-of-USP7-interactions-and-their-role-in-cancer)
 * Transcriptomics. See these projects; [1](https://github.com/EwingLabWiki/insilicoProjects/wiki/The-complex-system-of-interactions-between-canonical-and-non-canonical-Wnt-signalling-components-in-colorectal-cancer.-A-TCGA-data-mining-approach), [2](/EwingLabWiki/insilicoProjects/wiki/The-Pathways-and-Biological-Processes-Interrupted-in-Neural-Progenitor-Cells-by-Zika-Virus-Infection), [3](EwingLabWiki/insilicoProjects/wiki/Investigating-How-Beta-Catenin-is-Regulated-Across-Prostate-Tumour-Samples)
 
+## What tools do I want to use and what skills do I want to develop?
+Whilst these are all data-driven projects, consider whether:
+* You want to make use of web-based tools primarily or want to further develop your coding skills (e.g. R, Python, SQL)
+* You want a more 'computational' project, or one that is less so, and might make use of theanalytical skills that you have.
+ 
