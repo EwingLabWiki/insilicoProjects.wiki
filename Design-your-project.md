@@ -37,4 +37,5 @@ Current research in the laboratory, and for which omics datasets have ben genera
 * Zika infection of brain tumor cells. A multi-omics study to identify the molecular mechanisms by which the Zika virus causes cell death in neural precursor cells and oncolysis of brain tumor cells
 * Integration of SNP data on molecular networks
 * Mining the Cancer Cell Dependency Map
+* Targets: DDIT3, AJUBA ...
  
