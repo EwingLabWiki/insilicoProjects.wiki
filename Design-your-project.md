@@ -1,4 +1,4 @@
-Whilst we have specific areas of research interest in our group, we encourage new members of the group or those undertaking final year projects to develop their own project ideas. These ideas can then be refined in discussion with other members of the group. There's more on our research interests [here](/EwingLabWiki/insilicoProjects/wiki/Home), where you can also find lists of relevant papers. See also the list of useful tools and resources [here](/EwingLabWiki/insilicoProjects/wiki/Bioinformatics-Tools-and-Links). You will also find links to representative projects (abstracts and a representative figure or two) - see the menu. Have a read though these, our research interests and then condider the points below when you think about specific projects. Once you have a project idea, you can begin to draft a project summary. This will be refined, so that you can write up your project overview for submission.
+Whilst we have specific areas of research interest in our group, we encourage new members of the group or those undertaking final year projects to develop their own project ideas. These ideas can then be refined in discussion with other members of the group. There's more on our research interests [here](/EwingLabWiki/insilicoProjects/wiki/Home), where you can also find lists of relevant papers. See also the list of useful tools and resources [here](/EwingLabWiki/insilicoProjects/wiki/Bioinformatics-Tools-and-Links). You will also find links to representative projects (abstracts and a representative figure or two) - see the menu. Have a read though these, our research interests and then consider the points below when you think about specific projects. Once you have a project idea, you can begin to draft a project summary. This will be refined, so that you can write up your project overview for submission.
 
 
 # Project and Question types
@@ -31,11 +31,5 @@ Whilst these are all data-driven projects, consider whether:
 * You want to make use of web-based tools primarily or want to further develop your coding skills (e.g. R, Python, SQL)
 * You want a more 'computational' project (see [1](/EwingLabWiki/insilicoProjects/wiki/A-novel-method-to-discover-new-Wnt-signaling-components-in-colorectal-cancer-utilizing-CRISPR-Cas9-genetic-screens), [2](/EwingLabWiki/insilicoProjects/wiki/Reconstruction-and-Visualisation-of-the-Wnt-Signalling-Network-by-Text-Mining-of-Scientific-Literature)), or one that is less so (see [1](/EwingLabWiki/insilicoProjects/wiki/Proposed-Novel-Interactions-in-The-Wnt-Signalling-Pathway), [2](/EwingLabWiki/insilicoProjects/wiki/Curation-of-USP7-interactions-and-their-role-in-cancer)), and might make use of the analytical skills that you have.
  
-## Specific projects for 2021
-Current research in the laboratory, and for which omics datasets have ben generated:
-* USP7 proteomics study (identifying possible substrates of the de-ubiquitinase USP7 in colorectal cancer)
-* Zika infection of brain tumor cells. A multi-omics study to identify the molecular mechanisms by which the Zika virus causes cell death in neural precursor cells and oncolysis of brain tumor cells
-* Integration of SNP data on molecular networks
-* Mining the Cancer Cell Dependency Map
-* Targets: DDIT3, AJUBA ...
+
  
