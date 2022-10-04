@@ -1,11 +1,6 @@
 ### Mapping the Zika viral protein interactome
 
-
-
-
-
-
-
+The Zika virus (ZIKV) is a mosquito-borne Flavirus that may cause microcephaly in the unborn children of infected women. Recently, it has been shown that ZIKV is highly neurotropic and is able to kill CNS tumor cells, making it the basis of a potential oncolytic virotherapy. Upon entering the host human cell, multiple non-structural ZIKV (NS) proteins are produced with diverse functions. The functions and interactions of these NS proteins are not fully understood, and our interest is to map the ZIKV-host protein-protein interactions networks. We are using different techniques to do this, including analysis and data-mining of existing datasets, and also mass-spectrometry proteomics. In the latter experiments, we use the ZIKV NS proteins as 'baits' to capture the human host protein interaction partners, which are then identified using mass-spectrometry. In this project, you will help these efforts by mining existing protein interaction datasets to identify key protein-protein interactions that can then be tested in the lab.   
 
 Selected papers
 https://www.zotero.org/ewinglab/collections/BI6UFZNA
