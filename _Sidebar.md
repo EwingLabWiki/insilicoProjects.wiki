@@ -4,6 +4,7 @@
     - [Useful links](Bioinformatics-Tools-and-Links)
 
  - **CURRENT PROJECTS**
+    - [Omics analysis/Zika virus](Mapping-protein-protein-interactions-for-Zika-virus-non-structural-(NS)-proteins)
 
  - **PREVIOUS PROJECTS**
 
