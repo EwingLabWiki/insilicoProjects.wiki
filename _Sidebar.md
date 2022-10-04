@@ -3,6 +3,8 @@
     - [Design your project](Design-your-project)
     - [Useful links](Bioinformatics-Tools-and-Links)
 
+ - **CURRENT PROJECTS**
+
  - **PREVIOUS PROJECTS**
 
  - Curation and Text Mining
