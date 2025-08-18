@@ -4,7 +4,7 @@
     - [Useful links](Bioinformatics-Tools-and-Links)
 
  - **CURRENT PROJECTS**
-    - [Projects 2025: Biomedical knowledge graphs](Biomedical-knowledge-graphs-and-cancer-data-analysis)
+    - [2025: Biomedical knowledge graphs](Biomedical-knowledge-graphs-and-cancer-data-analysis)
     - [Omics analysis/Zika virus](Mapping-protein-protein-interactions-for-Zika-virus-non-structural-(NS)-proteins)
 
  - **PREVIOUS PROJECTS**
