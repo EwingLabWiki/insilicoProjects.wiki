@@ -10,7 +10,6 @@
 
 <h3>What will I gain from working in this group?</h3>
 <ul>
-<li>Gain an in-depth understanding of the biology of colorectal cancer and Wnt signaling</li>
 <li>How to use large-scale datasets to answer interesting and important biological / biomedical questions</li>
 <li>How to visualize and represent complex or large-scale data</li>
 <li>How to analyse specific types of biological data (sequence, gene-expression, proteomic) and how to interpret the results</li>
