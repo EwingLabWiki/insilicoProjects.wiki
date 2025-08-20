@@ -29,3 +29,20 @@ Use link prediction to identify cross-cancer biomarkers or targets.
 #### Useful Resources
 
 https://youtu.be/-jkKlY9UA_Y
+
+##### Project Part I
+
+Work as a team to understand the literature and resources available in the biomedical knowledge-graph space. 
+Seek to understand in detail:
+
+ * What is a KG?
+ * How are KGs constructed from biomedical data?
+ * What types of data and what are the sources? 
+ * How are KGs represented?
+ * How do we query a KG?
+ * How do we store the underlying data?
+ * How could we evaluate how useful a KG is or compare one KG to another?
+
+##### Project Part II
+
+Choose one of these project areas
