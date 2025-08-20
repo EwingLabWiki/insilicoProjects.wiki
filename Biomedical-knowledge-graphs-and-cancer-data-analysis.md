@@ -13,16 +13,17 @@ Knowledge graphs are a powerful way to speed up discovery in biomedical research
 
 ##### Multi-Omics Integration into KGs
 
-Incorporate transcriptomics, proteomics, and metabolomics data into an existing KG.
+ * Incorporate transcriptomics, proteomics, and metabolomics data into an existing KG.
+ * Repurpose existing drugs for paediatric brain tumours by integrating multi-omics data
 
 ##### Rare Cancer Knowledge Graph from Literature
 
-Mine PubMed abstracts and clinical trial registries for a rare cancer (e.g., sarcoma) and build a domain-specific KG.
+ * Construct a domain-specific KG for a rare cancer such as a paediatric brain tumour such as AT/RT or medulloblastoma by mining pubmed abstracts
 
 
 ##### Pan-Cancer Biomarker Discovery via KG Inference
 
-Integrate TCGA/ICGC mutation and expression data with a KG (e.g., Hetionet, TarKG).
+* Integrate TCGA/ICGC mutation and expression data with a KG (e.g., Hetionet, TarKG).
 
 Use link prediction to identify cross-cancer biomarkers or targets.
 #### Useful Resources
