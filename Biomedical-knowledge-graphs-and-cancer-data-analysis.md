@@ -42,6 +42,7 @@ Seek to understand in detail:
  * How do we query a KG?
  * How do we store the underlying data?
  * How could we evaluate how useful a KG is or compare one KG to another?
+ * What biomedical KGs are available that would be suitable for your project? 
 
 ##### Project Part II
 
