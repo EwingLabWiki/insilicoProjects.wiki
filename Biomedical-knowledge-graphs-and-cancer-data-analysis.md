@@ -11,7 +11,20 @@ Knowledge graphs are a powerful way to speed up discovery in biomedical research
 * What informatics resources - e.g. take PrimeKG and construct graph database for querying?
 * Compare generic vs disease-specific KGs?
 
+##### Multi-Omics Integration into KGs
 
+Incorporate transcriptomics, proteomics, and metabolomics data into an existing KG.
+
+##### Rare Cancer Knowledge Graph from Literature
+
+Mine PubMed abstracts and clinical trial registries for a rare cancer (e.g., sarcoma) and build a domain-specific KG.
+
+
+##### Pan-Cancer Biomarker Discovery via KG Inference
+
+Integrate TCGA/ICGC mutation and expression data with a KG (e.g., Hetionet, TarKG).
+
+Use link prediction to identify cross-cancer biomarkers or targets.
 #### Useful Resources
 
 https://youtu.be/-jkKlY9UA_Y
