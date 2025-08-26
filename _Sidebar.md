@@ -5,7 +5,7 @@
 
  - **CURRENT PROJECTS**
     - [2025: Biomedical knowledge graphs](Biomedical-knowledge-graphs-and-cancer-data-analysis)
-    - [Omics analysis/Zika virus](Mapping-protein-protein-interactions-for-Zika-virus-non-structural-(NS)-proteins)
+    - [2022-2024: Omics analysis/Zika virus](Mapping-protein-protein-interactions-for-Zika-virus-non-structural-(NS)-proteins)
 
  - **PREVIOUS PROJECTS**
 
