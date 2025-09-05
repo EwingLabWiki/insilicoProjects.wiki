@@ -30,7 +30,8 @@ Possible specific project areas:
  * Incorporate transcriptomics, proteomics, and metabolomics data into an existing KG.
  * Repurpose existing drugs for paediatric brain tumours by integrating multi-omics data
  * Construct a domain-specific KG for a rare cancer such as a paediatric brain tumour such as AT/RT or medulloblastoma by mining pubmed abstracts
-* Integrate TCGA/ICGC mutation and expression data with a KG (e.g., Hetionet, TarKG).
+ * Integrate TCGA/ICGC mutation and expression data with a KG (e.g., Hetionet, TarKG).
+
 
 #### Useful Resources
 
