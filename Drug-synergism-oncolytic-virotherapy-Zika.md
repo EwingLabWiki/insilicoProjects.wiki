@@ -7,8 +7,12 @@ Knowledge graphs (KGs) provide a structured way to represent complex biomedical 
 
 ##### Zika virus as a potential oncolytic virotherapy
 
+The Zika virus shows oncolytic activity in a range of brain and CNS tumours suggesting that it may be used (or may help identify) mechanisms that can be used to control or kill these tumours. We have conducted multiple experiments to identify the gene-expression profiles of brain tumour and neuroblastoma cells when infected with Zika to understand the genes and mechanisms that are involved in the oncolytic process. 
 
-#### Aim 
+* https://www.nature.com/articles/s41598-025-97804-8
 
- * Can we use resources such as CMap to identify drugs(s) that may work synergistically along with the oncolytic effect of Zika virus in brain and CNS tumours?
- * Use the Connectopaedia/cmap/connectivity map (https://www.broadinstitute.org/connectivity-map-cmap) to explore e.g. Zika data https://clue.io
+
+#### Aims
+
+ * Can we use resources such as CMap ((https://www.broadinstitute.org/connectivity-map-cmap) to identify drugs(s) that may work synergistically along with the oncolytic effect of Zika virus in brain and CNS tumours?
+ * Use available gene-expression data from Zika infection experiments in conjunction with CMap to identify drugs that might enhance this profile? 
