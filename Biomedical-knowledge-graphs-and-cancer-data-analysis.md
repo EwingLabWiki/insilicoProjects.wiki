@@ -19,7 +19,7 @@ Seek to understand in detail:
  * How do we query a KG?
  * How do we store the underlying data?
  * How could we evaluate how useful a KG is or compare one KG to another?
- * What biomedical KGs are available that would be suitable for your project? 
+ * What biomedical KGs are available that would be suitable for your project (e.g., Hetionet, PrimeKG, Petagraph ...)? 
  * What types of omics data (gene-expression, proteomics, variants and mutations e.g. COSMIC database) could be integrated with the KG, and what discoveries might we make?
  * Can we use a generic biomedical KG or is a disease-specific one (if available) better or need to be constructed?
 
@@ -30,7 +30,7 @@ Possible specific project areas:
  * Incorporate transcriptomics, proteomics, and metabolomics data into an existing KG.
  * Repurpose existing drugs for paediatric brain tumours by integrating multi-omics data
  * Construct a domain-specific KG for a rare cancer such as a paediatric brain tumour such as AT/RT or medulloblastoma by mining pubmed abstracts
- * Integrate TCGA/ICGC mutation and expression data with a KG (e.g., Hetionet, TarKG).
+ * Integrate TCGA/ICGC mutation and expression data with a KG.
 
 
 #### Useful Resources
