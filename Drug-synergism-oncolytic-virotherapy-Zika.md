@@ -1,6 +1,10 @@
 ### Using 
 
+
 #### Overview 
-Knowledge graphs (KGs) are a powerful way to speed up discovery in biomedical research by helping researchers connect data across massive and scattered datasets. Instead of manually searching through literature, omics data, and pathway databases, a knowledge graph integrates these sources into a single, connected map of biological relationships. This makes it possible to spot non-obvious links—for example, between a drug and a novel target, or between a gene and a disease pathway—and turn them into concrete experiments. 
- *
- Use the Connectopaedia/cmap/connectivity map to explore e.g. Zika data https://clue.io
+
+Knowledge graphs (KGs) provide a structured way to represent complex biomedical information as networks of entities (such as genes, drugs, pathways, and diseases) linked by their relationships. In oncology, this graph-based view is especially powerful for uncovering novel drug combinations: by tracing connections between molecular targets, cellular responses, and clinical phenotypes, KGs can highlight pairs of drugs that act on complementary pathways and may therefore work synergistically. The Connectivity Map (CMap) is a repository of data that can be used to build a KG focused on the connection between drugs and gene-expression profiles. CMap catalogs how chemical and genetic perturbations alter gene expression profiles in human cells. In this project we will use CMap to identify pairs of drugs that can act synergistically - i.e. so that their combined signatures achieve enhanced therapeutic effects.
+
+
+
+ * Use the Connectopaedia/cmap/connectivity map (https://www.broadinstitute.org/connectivity-map-cmap) to explore e.g. Zika data https://clue.io
