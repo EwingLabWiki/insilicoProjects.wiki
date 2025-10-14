@@ -36,6 +36,10 @@ Possible specific project areas:
 
 #### Useful Resources
 
+Intro to biomedical knowledge graphs:
 https://youtu.be/-jkKlY9UA_Y
+
+Conference presentation showing the potential of knowledge graphs:
+https://youtu.be/-sTeNndMLSA?list=PLmX8XnLr6zeEEr8nLraOvSdHnTccAE5sR
 
 
