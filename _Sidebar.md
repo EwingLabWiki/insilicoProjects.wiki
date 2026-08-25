@@ -12,7 +12,7 @@
  - **PREVIOUS PROJECTS**
  - 2025-6
     - [Wnt signaling and cancer](Differential-regulation-β-catenin-transcriptional-activity-medulloblastoma-versus-colorectal-cancer)
-    - [Brain tumours](Integrative-Transcriptomic-Analysis-Adult-Paediatric Gliomas-Revealing-shared-molecular-pathways-potential-therapeutic-targets)
+    - [Brain tumours](Integrative-Transcriptomic-Analysis-Adult-Paediatric-Gliomas)
     - [Brain tumours](ATRT-vs-Medulloblastoma-an-in-silico-approach-prioritise-drug-targets)
 
  - Curation and Text Mining
