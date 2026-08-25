@@ -3,13 +3,17 @@
     - [Design your project](Design-your-project)
     - [Useful links](Bioinformatics-Tools-and-Links)
 
- - **CURRENT PROJECTS**
+ - **CURRENT PROJECT AREAS**
     - [2025: Prediction of Zika susceptibility across tumours](Predict-Zika-suscept-tumour)
     - [2025: Drug synergism screen for oncolytic virotherapy](Drug-synergism-oncolytic-virotherapy-Zika)
     - [2025: Biomedical knowledge graphs](Biomedical-knowledge-graphs-and-cancer-data-analysis)
     - [2022-2024: Omics analysis/Zika virus](Mapping-protein-protein-interactions-for-Zika-virus-non-structural-(NS)-proteins)
 
  - **PREVIOUS PROJECTS**
+ - 2025-6
+    - [Wnt signalling and cancer](Differential regulation of β-catenin transcriptional activity in medulloblastoma versus colorectal cancer)
+    - [Brain tumours](Integrative Transcriptomic Analysis of Adult and Paediatric Gliomas: Revealing shared molecular pathways and potential for therapeutic targets)
+    - [Brain tumours](ATRT vs Medulloblastoma: an in silico approach to prioritise drug targets)
 
  - Curation and Text Mining
     - [Wnt network](The-Wnt-Signalling-Network.-A-Curation-project-of-the-wider-protein-interaction-network-of-Wnt-signalling)
