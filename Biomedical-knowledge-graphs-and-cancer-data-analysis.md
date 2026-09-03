@@ -70,6 +70,8 @@ _We are constructing a knowledge graph from the pubmed abstracts below. Using th
 
 We could also prompt the GenAI to provide us with CSV files (a commonly used format for import to KG tools). There are many different tools available for KG creation and analysis, here we use Memgraph which is an open source variant of Neo4j.
 
+Here are some example CSV files generated from this set of pubmed abstracts
+
 
 
 CSV files
