@@ -8,7 +8,7 @@
 
 The overall goal of this project is to evaluate using biomedical knowledge graphs as a means for discovery in cancer-associated omics datasets.
 
-##### Project Part I
+## Project Part I
 
 Work as a team to understand the literature and resources available in the biomedical knowledge-graph space. 
 Seek to understand in detail:
@@ -24,7 +24,7 @@ Seek to understand in detail:
  * What types of omics data (gene-expression, proteomics, variants and mutations e.g. COSMIC database) could be integrated with the KG, and what discoveries might we make?
  * Can we use a generic biomedical KG or is a disease-specific one (if available) better or need to be constructed?
 
-###### Building a Knowledge Graph from literature
+### Building a Knowledge Graph from literature
 
 These are the specific steps we could use to build a KG from a set of papers (note in this case we can use the abstracts of the papers alone since they will summarize the principle 'entities' and 'relations' between the entities that the paper describes)
 
@@ -105,7 +105,7 @@ Query using Cypher
 Visualize in Memgraph Lab
 
 
-##### Project Part II
+## Project Part II
 
 Possible specific project areas:
 
