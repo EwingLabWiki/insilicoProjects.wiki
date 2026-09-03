@@ -4,9 +4,9 @@
     - [Useful links](Bioinformatics-Tools-and-Links)
 
  - **CURRENT PROJECT AREAS**
-    - [2025: Prediction of Zika susceptibility across tumours](Predict-Zika-suscept-tumour)
-    - [2025: Drug synergism screen for oncolytic virotherapy](Drug-synergism-oncolytic-virotherapy-Zika)
-    - [2025: Biomedical knowledge graphs](Biomedical-knowledge-graphs-and-cancer-data-analysis)
+    - [2026: Biomedical knowledge graphs](Biomedical-knowledge-graphs-and-cancer-data-analysis)
+    - [2026: Prediction of Zika susceptibility across tumours](Predict-Zika-suscept-tumour)
+    - [2026: Drug synergism screen for oncolytic virotherapy](Drug-synergism-oncolytic-virotherapy-Zika)
     - [2022-2024: Omics analysis/Zika virus](Mapping-protein-protein-interactions-for-Zika-virus-non-structural-(NS)-proteins)
 
  - **PREVIOUS PROJECTS**
