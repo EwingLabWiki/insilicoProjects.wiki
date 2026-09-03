@@ -24,6 +24,11 @@ Seek to understand in detail:
  * What types of omics data (gene-expression, proteomics, variants and mutations e.g. COSMIC database) could be integrated with the KG, and what discoveries might we make?
  * Can we use a generic biomedical KG or is a disease-specific one (if available) better or need to be constructed?
 
+###### Building a Knowledge Graph from literature
+
+
+
+
 ##### Project Part II
 
 Possible specific project areas:
