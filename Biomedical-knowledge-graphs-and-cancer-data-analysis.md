@@ -26,7 +26,73 @@ Seek to understand in detail:
 
 ###### Building a Knowledge Graph from literature
 
+These are the specific steps we could use to build a KG from a set of papers (note in this case we can use the abstracts of the papers alone since they will summarize the principle 'entities' and 'relations' between the entities that the paper describes)
 
+1. Select or curate a set of PubMed abstracts
+
+2. Entity and relationship extraction
+
+The power of Generative AI tools has completely changed this step  - and we can now use e.g. copilot to perform this step.
+An example prompt might be:
+
+_We are constructing a knowledge graph from the pubmed abstracts below. Using the schema below for entity and relationship extraction, produce entity and relationship CSV files suitable for import to Neo4j  _                                                                          
+{                                                                                                                                            
+  "nodes": [                                                                                                                                 
+    "Gene",                                                                                                                                  
+    "Protein",                                                                                                                               
+    "Pathway",                                                                                                                               
+    "BiologicalProcess",                                                                                                                     
+    "Disease",                                                                                                                               
+    "Drug",                                                                                                                                  
+    "Variant",                                                                                                                               
+    "CellType",                                                                                                                              
+    "Tissue"                                                                                                                                 
+  ],                                                                                                                                         
+                                                                                                                                             
+  "relationships": [                                                                                                                         
+    "ENCODES",                                                                                                                               
+    "INTERACTS_WITH",                                                                                                                        
+    "PHOSPHORYLATES",                                                                                                                        
+    "UBIQUITINATES",                                                                                                                         
+    "ACTIVATES",                                                                                                                             
+    "INHIBITS",                                                                                                                              
+    "STABILIZES",                                                                                                                            
+    "PARTICIPATES_IN",                                                                                                                       
+    "PROMOTES",                                                                                                                              
+    "SUPPRESSES",                                                                                                                            
+    "TREATS",                                                                                                                                
+    "ASSOCIATED_WITH",                                                                                                                       
+    "HAS_VARIANT"                                                                                                                            
+  ]                                                                                                                                          
+}   
+
+(Note that this uses a predefined set of entity and relationship types, but we could alter these appropriately according to our goals - i.e. what types of entities and relations we want to capture from the abstracts).
+
+We could also prompt the GenAI to provide us with CSV files (a commonly used format for import to KG tools). There are many different tools available for KG creation and analysis, here we use Memgraph which is an open source variant of Neo4j.
+
+
+
+CSV files
+↓
+Memgraph LOAD CSV
+↓
+Graph created
+↓
+Query using Cypher
+↓
+Visualize in Memgraph Lab
+
+
+↓
+CSV files
+↓
+Memgraph LOAD CSV
+↓
+Graph created
+↓
+Query using Cypher
+↓
+Visualize in Memgraph Lab
 
 
 ##### Project Part II
