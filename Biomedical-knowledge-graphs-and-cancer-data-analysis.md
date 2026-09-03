@@ -68,7 +68,7 @@ _We are constructing a knowledge graph from the pubmed abstracts below. Using th
 
 (Note that this uses a predefined set of entity and relationship types, but we could alter these appropriately according to our goals - i.e. what types of entities and relations we want to capture from the abstracts).
 
-We could also prompt the GenAI to provide us with CSV files (a commonly used format for import to KG tools). There are many different tools available for KG creation and analysis, here we use Memgraph which is an open source variant of Neo4j.
+We could also prompt the GenAI to provide us with CSV files (a commonly used format for import to KG tools). There are many different tools available for KG creation and analysis, here we use [Memgraph](https://memgraph.com/) which is an open source variant of [Neo4j](https://neo4j.com/).
 
 Here are some example CSV files generated from [this set of pubmed abstracts](https://github.com/EwingLabWiki/insilicoProjects/blob/main/abstract-33536604-set.txt). These were generated using copilot and we asked the GenAI to provide us with a separate file for each type of entity:
 
