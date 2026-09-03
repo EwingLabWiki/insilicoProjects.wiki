@@ -70,8 +70,16 @@ _We are constructing a knowledge graph from the pubmed abstracts below. Using th
 
 We could also prompt the GenAI to provide us with CSV files (a commonly used format for import to KG tools). There are many different tools available for KG creation and analysis, here we use Memgraph which is an open source variant of Neo4j.
 
-Here are some example CSV files generated from [this set of pubmed abstracts](https://github.com/EwingLabWiki/insilicoProjects/blob/main/abstract-33536604-set.txt)
+Here are some example CSV files generated from [this set of pubmed abstracts](https://github.com/EwingLabWiki/insilicoProjects/blob/main/abstract-33536604-set.txt). These were generated using copilot and we asked the GenAI to provide us with a separate file for each type of entity:
 
+[Diseases](https://github.com/EwingLabWiki/insilicoProjects/blob/main/Disease.csv)
+[Genes](https://github.com/EwingLabWiki/insilicoProjects/blob/main/Gene.csv)
+[Proteins](https://github.com/EwingLabWiki/insilicoProjects/blob/main/Protein.csv)
+[Pathways](https://github.com/EwingLabWiki/insilicoProjects/blob/main/Pathway.csv)
+[Tissues](https://github.com/EwingLabWiki/insilicoProjects/blob/main/Tissue.csv)
+[Variants](https://github.com/EwingLabWiki/insilicoProjects/blob/main/Variant.csv)
+
+[Relationships](https://github.com/EwingLabWiki/insilicoProjects/blob/main/Relationships.csv)
 
 
 CSV files
