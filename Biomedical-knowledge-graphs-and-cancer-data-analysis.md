@@ -24,6 +24,14 @@ Seek to understand in detail:
  * What types of omics data (gene-expression, proteomics, variants and mutations e.g. COSMIC database) could be integrated with the KG, and what discoveries might we make?
  * Can we use a generic biomedical KG or is a disease-specific one (if available) better or need to be constructed?
 
+#### Useful Resources
+
+Intro to biomedical knowledge graphs:
+https://youtu.be/-jkKlY9UA_Y
+
+Conference presentation showing the potential of knowledge graphs:
+https://youtu.be/-sTeNndMLSA?list=PLmX8XnLr6zeEEr8nLraOvSdHnTccAE5sR
+
 ### Building a Knowledge Graph from literature
 
 These are the specific steps we could use to build a KG from a set of papers (note in this case we can use the abstracts of the papers alone since they will summarize the principle 'entities' and 'relations' between the entities that the paper describes)
@@ -79,30 +87,11 @@ Here are some example CSV files generated from [this set of pubmed abstracts](ht
 [Tissues](https://github.com/EwingLabWiki/insilicoProjects/blob/main/Tissue.csv)
 [Variants](https://github.com/EwingLabWiki/insilicoProjects/blob/main/Variant.csv)
 
+... and a file of the relations between the entities:
+ 
 [Relationships](https://github.com/EwingLabWiki/insilicoProjects/blob/main/Relationships.csv)
 
-
-CSV files
-↓
-Memgraph LOAD CSV
-↓
-Graph created
-↓
-Query using Cypher
-↓
-Visualize in Memgraph Lab
-
-
-↓
-CSV files
-↓
-Memgraph LOAD CSV
-↓
-Graph created
-↓
-Query using Cypher
-↓
-Visualize in Memgraph Lab
+Load these data into Memgraph and explore visualizing and querying the KG.
 
 
 ## Project Part II
@@ -115,12 +104,6 @@ Possible specific project areas:
  * Integrate TCGA/ICGC mutation and expression data with a KG.
 
 
-#### Useful Resources
 
-Intro to biomedical knowledge graphs:
-https://youtu.be/-jkKlY9UA_Y
-
-Conference presentation showing the potential of knowledge graphs:
-https://youtu.be/-sTeNndMLSA?list=PLmX8XnLr6zeEEr8nLraOvSdHnTccAE5sR
 
 
